@@ -1,13 +1,3 @@
-## Command line client 
-
-You'll need to export two enviroment variables. The first is the IriusRisk server which should include protocol and hostname (with optional port) but not path. The second is your API token.
-
-```
-$ export IRIUS_SERVER=https://instance.iriusrisk.com
-$ export IRIUS_API_TOKEN=123-123-123-123-123
-```
-The alternative is to include those values as command-line parameters `--irius-server` and `--api-token`, respectively. 
-
 For help, just run `startleft without any arguments.
 
 ```
