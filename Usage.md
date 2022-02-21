@@ -1,4 +1,4 @@
-For help, just run `startleft` without any arguments:
+For help, just run `startleft` without arguments:
 
 ```
 $ startleft
