@@ -1,3 +1,4 @@
+## Command-Line
 For help, just run `startleft` without arguments:
 
 ```
