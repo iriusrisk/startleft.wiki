@@ -123,9 +123,9 @@ dataflows:
 
 Will create this threat model in IriusRisk:
 
-![Threat Model](docs/images/manual_threat_model.png)
+![manual_threat_model](https://user-images.githubusercontent.com/78788891/154970903-61442af4-6792-4cd1-8dad-70fb347f5f4d.png)
 
-![Threat Model Threats](docs/images/manual_threats.png)
+![manual_threats](https://user-images.githubusercontent.com/78788891/154971033-5480f0b7-0d2f-4f53-83ef-b29c569fec86.png)
 
 The example is provided and can be run using this command:
 
