@@ -3,8 +3,8 @@ Defined in https://github.com/iriusrisk/OpenThreatModel/wiki
 
 # OTM Tutorials
 
-## Introduction to OTM
-(pending: external link)
+## Introduction to the Open Threat Model Standard
+https://www.iriusrisk.com/resources-blog/introduction-to-the-open-threat-model-standard
 
-## How to create an OTM parser
-(pending: external link)
+## How to create an Open Threat Model parser
+https://www.iriusrisk.com/resources-blog/how-to-create-an-open-threat-model-parser
