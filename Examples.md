@@ -57,7 +57,10 @@ startleft run --type cloudformation --otm elb-with-waf.otm --name "CFT ELB With 
 
 ### Security Groups Example
 
-An example that includes AWS Load Balancer, Service and Canary components with their Security Groups.
+An example that includes AWS Load Balancer, Service, Canary and VPCEndpoint components with their Security Groups.
+```
+startleft run --type cloudformation --otm security-groups.otm --name "Security Groups Example" --id "security-groups-example" --recreate cloudformation_for_security_group_tests.json
+```
 
 
 
