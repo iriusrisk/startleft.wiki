@@ -55,6 +55,12 @@ Or both commands in one step:
 startleft run --type cloudformation --otm elb-with-waf.otm --name "CFT ELB With Waf" --id "cft-elb-with-waf" --recreate elb-with-waf.json
 ```
 
+### Security Groups Example
+
+An example that includes AWS Load Balancer, Service and Canary components with their Security Groups.
+
+
+
 ## Terraform HCL2
 
 StartLeft can also parse Terraform source files and an example is provided in the `examples` directory.
