@@ -84,8 +84,6 @@ StartLeft supports parsing Terraform source files. An example is provided in the
 ```shell
 startleft run \
 	--type hcl2 \
-	--map defaults_map.yaml \
-	--map terraform_aws_map.yaml \
 	--otm elb.otm \
 	--name "Terraform ELB" \
 	--id "terraform-elb" \
