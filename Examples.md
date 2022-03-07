@@ -4,7 +4,7 @@ You can find some example source files inside the `examples` directory:
 
 * `examples/manual` contains the OTM example file detailed in [Hand Crafted OTM](#hand-crafted-OTM).
 
-* `examples/terraform` contains Terraform example files to convert into OTM format. 
+* `examples/terraform` contains a Terraform example file to convert into OTM format. 
 
 ## Cloudformation
 
@@ -69,7 +69,7 @@ startleft run --type cloudformation --otm security-groups.otm --name "Security G
 StartLeft can also parse Terraform source files and an example is provided in the `examples` directory.
 
 ```
-startleft run --type hcl2 --map defaults_map.yaml --map terraform_aws_map.yaml --otm elb.otm --name "Terraform ELB" --id "terraform-elb" --recreate elb.tf
+startleft run --type hcl2 --otm elb.otm --name "Terraform ELB" --id "terraform-elb" --recreate elb.tf
 ```
 
 ## Hand crafted OTM
