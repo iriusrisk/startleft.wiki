@@ -27,7 +27,7 @@ startleft parse \
 	--id "cft-mn-sg-lb" \
 	multinetwork_security_groups_with_lb.json
 ```
-It is also possible to include your own mapping file or files, thus overriding the default internal CloudFormation mapper file:
+It is also possible to include your own mapping file or files, thus overriding the default internal CloudFormation mapping file:
 ```shell
 startleft parse \
 	--type cloudformation \
